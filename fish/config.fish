@@ -6,3 +6,4 @@ set -g fish_greeting ""
 set -gx EDITOR nvim
 set -gx VISUAL nvim
 set -gx TERMINAL ghostty
+set -gx SSH_AUTH_SOCK /home/romulus/.bitwarden-ssh-agent.sock
